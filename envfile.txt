@@ -1,0 +1,5 @@
+APP_DB_HOST=localhost
+APP_DB_NAME=zai_lab4
+APP_DB_USER=zai_user
+APP_DB_PASS=zai_pass123
+APP_DB_PORT=3306
